@@ -24,7 +24,7 @@ class DetailActivity : AppCompatActivity(), DetailContract.View {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_detail)
+        setContentView(R.layout.activitydetail)
 
         txtNombre = findViewById(R.id.txtNombre)
         txtDescripcion = findViewById(R.id.txtDescripcion)
